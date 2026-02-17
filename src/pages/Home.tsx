@@ -491,6 +491,7 @@ export default function Home() {
               className="contact-form"
               name="contact"
               method="POST"
+              action="/"
               data-netlify="true"
               netlify-honeypot="bot-field"
               onSubmit={async (e) => {
@@ -500,10 +501,15 @@ export default function Home() {
                 const formData = new FormData(form);
                 formData.append("form-name", "contact");
                 try {
+                  const params = new URLSearchParams();
+                  for (const [k, v] of formData.entries()) {
+                    if (typeof v === "string") params.append(k, v);
+                  }
+                  const body = params.toString();
                   const res = await fetch("/", {
                     method: "POST",
                     headers: { "Content-Type": "application/x-www-form-urlencoded" },
-                    body: new URLSearchParams(formData as unknown as Record<string, string>).toString(),
+                    body,
                   });
                   if (res.ok) {
                     setContactStatus("success");
