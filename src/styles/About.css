@@ -1,0 +1,310 @@
+.about-page {
+  margin-top: var(--spacing-xl);
+  margin-bottom: var(--spacing-3xl);
+}
+
+.about-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-section {
+  margin-bottom: var(--spacing-3xl);
+  position: relative;
+}
+
+.about-section h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  margin-bottom: var(--spacing-lg);
+  color: var(--clr-navy);
+}
+
+.lead-text {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--fg);
+  margin-bottom: var(--spacing-lg);
+  font-weight: 500;
+}
+
+.about-section p {
+  line-height: 1.8;
+  color: var(--muted);
+  margin-bottom: var(--spacing-md);
+}
+
+.logo-section {
+  text-align: center;
+  margin: var(--spacing-xl) 0;
+  padding: var(--spacing-lg);
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #f0fdfa 100%);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.about-logo {
+  max-width: 200px;
+  height: auto;
+  filter: drop-shadow(0 4px 8px rgba(31, 162, 168, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.about-logo:hover {
+  transform: scale(1.05);
+}
+
+.mission-header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.vision-objectives {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.vision-card,
+.objectives-card {
+  background: white;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius);
+  padding: var(--spacing-xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.vision-card::before,
+.objectives-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--clr-teal), var(--clr-green));
+}
+
+.vision-card h3,
+.objectives-card h3 {
+  color: var(--clr-navy);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.25rem;
+}
+
+.vision-card p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--clr-navy);
+  font-weight: 500;
+}
+
+.objectives-card ul {
+  margin: 0;
+  padding-left: var(--spacing-lg);
+}
+
+.objectives-card li {
+  margin-bottom: var(--spacing-sm);
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.founders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.founder-card {
+  background: white;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius);
+  padding: var(--spacing-xl);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.founder-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--clr-blue), var(--clr-indigo));
+}
+
+.founder-card h3 {
+  color: var(--clr-navy);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.25rem;
+}
+
+.founder-card p {
+  margin-bottom: var(--spacing-sm);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.founder-card .email {
+  color: var(--clr-teal);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.board-member-card {
+  background: white;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius);
+  padding: var(--spacing-lg);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.board-member-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--clr-purple), var(--clr-pink));
+}
+
+.board-member-card h3 {
+  color: var(--clr-navy);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.1rem;
+}
+
+.board-member-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.board-note {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: linear-gradient(135deg, var(--pastel-teal), var(--pastel-green));
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--clr-navy);
+  font-weight: 500;
+}
+
+.legal-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.legal-item {
+  background: white;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius);
+  padding: var(--spacing-lg);
+}
+
+.legal-item h4 {
+  color: var(--clr-navy);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.1rem;
+}
+
+.legal-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.focus-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.focus-area-card {
+  padding: var(--spacing-lg);
+  border-radius: var(--radius);
+  border: 2px solid var(--clr-border);
+  transition: all var(--transition);
+}
+
+.focus-area-card--teal {
+  border-color: var(--pastel-teal);
+  background: linear-gradient(135deg, rgba(143, 211, 214, 0.1), transparent);
+}
+
+.focus-area-card--green {
+  border-color: var(--pastel-green);
+  background: linear-gradient(135deg, rgba(167, 220, 188, 0.1), transparent);
+}
+
+.focus-area-card--orange {
+  border-color: var(--pastel-orange);
+  background: linear-gradient(135deg, rgba(246, 201, 153, 0.1), transparent);
+}
+
+.focus-area-card--yellow {
+  border-color: var(--pastel-yellow);
+  background: linear-gradient(135deg, rgba(248, 225, 137, 0.1), transparent);
+}
+
+.focus-area-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(36, 55, 70, 0.1);
+}
+
+.focus-area-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--clr-navy);
+}
+
+.focus-area-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.approach-item {
+  text-align: center;
+}
+
+.approach-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.approach-item h3 {
+  font-size: 1.15rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--clr-navy);
+}
+
+.approach-item p {
+  font-size: 0.95rem;
+  margin: 0;
+}

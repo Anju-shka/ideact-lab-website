@@ -1,0 +1,55 @@
+.publications-page {
+  margin-top: var(--spacing-xl);
+  margin-bottom: var(--spacing-3xl);
+  max-width: 1000px;
+}
+
+.publications-filter {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background: white;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius);
+}
+
+.publications-filter label {
+  font-weight: 600;
+  color: var(--clr-navy);
+}
+
+.year-select {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  color: var(--fg);
+  background: white;
+  cursor: pointer;
+  transition: border-color var(--transition);
+}
+
+.year-select:hover {
+  border-color: var(--clr-teal);
+}
+
+.year-select:focus {
+  outline: none;
+  border-color: var(--clr-teal);
+  box-shadow: 0 0 0 3px rgba(31, 162, 168, 0.1);
+}
+
+.publications-list {
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.no-results {
+  text-align: center;
+  padding: var(--spacing-3xl);
+  color: var(--muted);
+  font-size: 1.1rem;
+}

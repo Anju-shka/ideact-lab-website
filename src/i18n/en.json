@@ -1,0 +1,292 @@
+{
+  "nav": {
+    "home": "Main Page",
+    "about": "About",
+    "governance": "Governance",
+    "publications": "Publications",
+    "news": "News",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "IDEACT – Laboratory of Innovative Policies",
+    "subtitle": "Public policy, applied research, results-based management, and technical assistance for sustainable development.",
+    "description": "IDEACT LAB is a research and advisory center that supports public institutions, organizations, SMEs, and development partners in the design, implementation, and evaluation of evidence-based interventions grounded in results and international standards. IDEACT LAB contributes to strengthening good governance, social cohesion, and sustainable development through policy analysis, technical assistance, and strategic partnerships.\n\nIDEACT LAB is a strategic partner for better policies, informed decision-making, and sustainable development.",
+    "cta": "Learn more about our services"
+  },
+  "cta": {
+    "contact": "Contact us",
+    "readMore": "Read more",
+    "download": "Download PDF",
+    "clickPhoto": "Click me"
+  },
+  "sections": {
+    "mission": "Our Mission",
+    "missionTitle": "IDEACT LAB – Laboratory of Innovative Policies",
+    "missionText": "IDEACT LAB is an independent research and advisory center established with the purpose of developing innovative, evidence-based public policies that contribute to sustainable social and economic development. The organization operates as a laboratory of ideas where academic research, public policy, and technology intersect to create practical and forward-looking solutions that address the challenges of modern societies in Albania and the region.",
+    "missionParagraph1": "IDEACT LAB is a research and advisory center that supports public institutions, organizations, SMEs, and development partners in the design, implementation, and evaluation of evidence-based interventions grounded in results and international standards.",
+    "missionParagraph2": "IDEACT LAB contributes to strengthening good governance, social cohesion, and sustainable development through policy analysis, technical assistance, and strategic partnerships.",
+    "missionParagraph3": "IDEACT LAB is a strategic partner for better policies, informed decision-making, and sustainable development.",
+    "missionSubtext": "An interdisciplinary environment where researchers, experts, and policymakers collaborate to design more effective, inclusive, and transparent public policies.",
+    "aboutIntro": "IDEACT LAB is an independent research and advisory organization operating at the intersection of applied research, public policy, and development practice. Through analytical expertise, institutional experience, and inter-institutional cooperation, IDEACT LAB supports the development of informed and implementable solutions to address economic and social challenges in Albania and the region, with a clear focus on impact and long-term sustainability.",
+    "aboutWeStandOut": "We are distinguished by:",
+    "aboutDiff1": "Deep expertise in complex policies and programs – Extensive experience working with public institutions and international donors on the design and evaluation of strategic interventions.",
+    "aboutDiff2": "Evidence-based approach and international standards – Structured analysis and proven practices ensuring quality and credibility.",
+    "aboutDiff3": "Focus on measurable and sustainable impact – Emphasis on long-term results that create value for institutions and communities.",
+    "aboutDiff4": "Partnership and inter-institutional collaboration – Strong, lasting partnerships with public and private actors to deliver coordinated and effective solutions.",
+    "aboutDiff5": "Professionalism and integrity in every engagement – Commitment to the highest professional standards, transparency, and accountability.",
+    "aboutMissionTitle": "Mission",
+    "aboutMissionText": "IDEACT LAB's mission is to support sustainable economic and social development through applied research, public policy analysis, and the provision of evidence- and results-based technical assistance. The Center aims to strengthen the capacities of public institutions, organizations, and SMEs in the design, implementation, monitoring, and evaluation of development interventions, while promoting good governance, transparency, and accountability at both central and local levels.",
+    "aboutCta": "About us",
+    "visionTitle": "Vision and Strategic Objectives",
+    "visionSubtitle": "Our strategic direction and organizational goals",
+    "focusAreasTitle": "Main Fields",
+    "whatWeDoTitle": "What We Do",
+    "publicationsTitle": "Publications",
+    "newsTitle": "News",
+    "latestPublications": "Latest Publications",
+    "latestNews": "Latest News"
+  },
+  "publications": {
+    "title": "Publications",
+    "pages": "pages",
+    "filterByYear": "Filter by year",
+    "all": "All"
+  },
+  "news": {
+    "title": "News",
+    "category": {
+      "project": "New Project",
+      "workshop": "Workshop",
+      "announcement": "Announcement"
+    }
+  },
+  "whatWeDo": {
+    "intro1": "IDEACT LAB provides research and advisory services to public and private actors, supporting the transformation of strategic priorities into implementable policies, programs, and projects. Our approach is grounded in analysis, collaboration, and a strong focus on results.",
+    "intro2": "IDEACT LAB conducts applied studies, evaluations, and analyses that support informed decision-making and the design of effective public policies at both central and local levels.",
+    "pillar1": {
+      "title": "Institutional Support and Public Policy",
+      "description": "We support central and local government institutions in the design, implementation, monitoring, and evaluation of public policies and strategies, promoting transparency, accountability, institutional performance, and effective implementation.",
+      "includes": "Strategic analysis and policy evaluations\nMonitoring and evaluation systems for strategies\nPreparation of local plans and policy documents\nTechnical assistance and institutional capacity building",
+      "cta": "Discover our public policy and good governance services"
+    },
+    "pillar2": {
+      "title": "Results-Based Management (RBM) and Evaluation",
+      "description": "We support organizations and institutions in designing, managing, and evaluating results-oriented interventions in line with international best practices.",
+      "includes": "Logical framework design and Theory of Change\nDefinition of performance indicators\nDevelopment of monitoring and evaluation systems\nResults-based reporting",
+      "cta": "Learn more about how we work with RBM and evaluation"
+    },
+    "pillar3": {
+      "title": "Donor-Funded Programs and Projects",
+      "description": "IDEACT LAB supports partners throughout the entire project cycle—from concept development to evaluation—including projects financed by the European Union and other international donors, ensuring quality, compliance, and sustainable impact.",
+      "includes": "Preparation of applications for competitive calls\nProject content development and structuring\nSupport for implementation and technical and financial reporting\nAssistance to ensure compliance with donor procedures",
+      "cta": "Learn more about our donor-funded program and project services"
+    },
+    "pillar4": {
+      "title": "Social Cohesion and Sustainable Development",
+      "description": "IDEACT LAB designs and supports interventions that strengthen social inclusion and improve living conditions in communities, contributing to more inclusive policies and equitable development. IDEACT LAB works with public institutions, organizations, and partners to develop evidence-based programs and initiatives that address social challenges and promote long-term sustainability.",
+      "includes": "Research and analysis on social and development issues\nDesign and evaluation of social and community-based interventions\nTechnical assistance for social inclusion programs\nCapacity building for institutions and organizations\nFacilitation of community engagement and dialogue",
+      "cta": "Learn more about our social cohesion and sustainable development services"
+    },
+    "pillar5": {
+      "title": "Innovation, Entrepreneurship, and Access to Finance",
+      "description": "IDEACT LAB supports innovation, entrepreneurship, and economic competitiveness through applied research, technical assistance, and facilitation of access to finance. We work with SMEs, startups, institutions, and development partners to strengthen economic actors' capacities and foster innovative ecosystems that contribute to sustainable development.",
+      "includes": "Research and analysis on innovation and economic development\nDesign of innovative projects and initiatives\nTechnical assistance for applications to financing programs\nSupport for SMEs and startups in meeting EU and donor requirements\nGuidance and preparation of technical documentation\nCapacity building for project management and implementation\nBrokerage and facilitation of partnerships between businesses, institutions, and partners",
+      "cta": "Learn more about our innovation, entrepreneurship, and access to finance services"
+    },
+    "sectionCta": "Learn more about our services"
+  },
+  "howWeWork": {
+    "title": "How We Work",
+    "intro": "IDEACT LAB's approach is based on a structured methodology focused on long-term impact. We combine applied research, policy analysis, and technical expertise to develop effective, implementable, and sustainable interventions. IDEACT LAB works in close partnership with relevant institutions and stakeholders to ensure that each intervention is evidence-based, context-sensitive, and aligned with international best practices.",
+    "clickForMore": "Click for more",
+    "clickForLess": "Show less",
+    "item1": "Evidence-based analysis",
+    "item1Desc": "In-depth analysis of needs, institutional capacities, and contextual factors to ensure relevant and well-informed interventions.",
+    "item2": "Strategic design of interventions",
+    "item2Desc": "Design of policies, programs, and projects using internationally recognized frameworks such as the Logical Framework and Theory of Change, ensuring coherence and long-term results orientation.",
+    "item3": "Technical assistance and capacity building",
+    "item3Desc": "Provision of technical expertise and support to strengthen partners' capacities for high-quality and effective implementation.",
+    "item4": "Monitoring, evaluation, and reporting",
+    "item4Desc": "Establishment of monitoring, reporting, and evaluation systems aligned with international standards, fostering institutional learning and continuous improvement.",
+    "item5": "Partnership and local ownership",
+    "item5Desc": "Engagement of key stakeholders throughout the process to strengthen partnerships, promote ownership, and ensure long-term sustainability.",
+    "item6": "Impact-oriented approach",
+    "item6Desc": "At IDEACT LAB, we aim to create sustainable value through interventions that deliver measurable results and contribute to improved policies and institutional practices.",
+    "closing": "This approach enables IDEACT LAB to contribute to the development of policies and interventions that generate sustainable results and long-term value for institutions and communities.",
+    "cta": "Learn more about our approach"
+  },
+  "whoWeWorkWith": {
+    "title": "Who We Work With",
+    "intro": "IDEACT LAB collaborates with a wide range of public and private partners to support effective policymaking and sustainable impact interventions.",
+    "clickForMore": "Click for more",
+    "item1Title": "Central and local government institutions",
+    "item1Desc": "Support in policy design, implementation, evaluation, capacity building, and decision-making processes.",
+    "item2Title": "Civil society organizations and foundations",
+    "item2Desc": "Collaboration to develop evidence-based programs and initiatives that contribute to social and institutional development.",
+    "item3Title": "International donors and development partners",
+    "item3Desc": "Engagement with bilateral and multilateral donors to support the design and implementation of programs addressing national and regional development priorities.",
+    "item4Title": "Academic and research institutions",
+    "item4Desc": "Cooperation to promote knowledge generation and strengthen the link between research and policymaking.",
+    "item5Title": "SMEs and innovation actors",
+    "item5Desc": "Support for economic actors in developing innovative initiatives and accessing finance, contributing to economic growth and competitiveness.",
+    "closing": "IDEACT LAB is a strategic partner for better policies and informed decision-making.",
+    "cta": "Who we partner with"
+  },
+  "focusAreas": {
+    "economic": {
+      "title": "Economic Development",
+      "description": "IDEACT LAB contributes to designing economic policies that promote competitiveness, sustainable investments, and regional development. Through empirical research, it analyzes the national economic structure and provides recommendations for effective reforms."
+    },
+    "social": {
+      "title": "Social Cohesion",
+      "description": "Promotes inclusive policies for social integration and empowerment of vulnerable groups. Its approach is based on equality, solidarity, and active participation in public processes."
+    },
+    "governance": {
+      "title": "Good Governance",
+      "description": "Supports transparency, accountability, and institutional efficiency through policy analysis, performance measurement, and promotion of public integrity. Includes developing mechanisms for monitoring and citizen participation."
+    },
+    "education": {
+      "title": "Education and Employment",
+      "description": "Analyzes the education system and labor market, proposing policies to improve the quality of education, professional training, and human capital development."
+    },
+    "environment": {
+      "title": "Environment and Innovation",
+      "description": "Promotes sustainable environmental policies and innovative projects for natural resource protection. Focuses on waste management, renewable energy, and green development."
+    },
+    "digitalization": {
+      "title": "Digitalization",
+      "description": "Seeks to integrate technology into governance through digital transformation, open data, and public innovation. Aims to make public institutions more efficient and accessible to citizens."
+    }
+  },
+  "vision": {
+    "title": "Vision",
+    "description": "IDEACT LAB's vision is to become a leading center and reference point in Albania and the region for applied research, public policy, and impact-oriented interventions. The goal is to support public and private actors in making more informed decisions, developing more effective policies and programs, and creating sustainable value for institutions and communities."
+  },
+  "values": {
+    "title": "Values",
+    "intro": "IDEACT LAB is guided by a set of values reflecting its commitment to professionalism, integrity, and long-term impact:",
+    "item1": "Evidence-based approach – Effective policies and interventions are built on robust analysis, reliable data, and continuous evaluation.",
+    "item2": "Integrity and transparency – Honest, professional, and accountable conduct in every collaboration and process.",
+    "item3": "Professionalism – Highest professional standards ensuring quality and credibility.",
+    "item4": "Impact focus – Result-oriented approaches with measurable impact for institutions and communities.",
+    "item5": "Collaboration and partnership – Close cooperation with public institutions, organizations, development partners, and other stakeholders.",
+    "item6": "Inclusion and equality – Inclusive approaches respecting diversity, gender equality, and human rights."
+  },
+  "objectives": {
+    "title": "Strategic Objectives",
+    "item1": "Scientific research and analysis of public policies in fields such as governance, economy, education, employment, and environment",
+    "item2": "Design and evaluation of strategies for sustainable social and economic development",
+    "item3": "Promotion of innovation in public administration through digitalization and data management",
+    "item4": "Development of capacities for experts, institutions, and organizations",
+    "item5": "Building bridges of international cooperation, for experience exchange and promotion of good policies"
+  },
+  "governance": {
+    "title": "Governance",
+    "subtitle": "Organizational structure and good governance principles",
+    "structureTitle": "Organizational Structure",
+    "structureText": "IDEACT LAB operates through the General Assembly, Board of Directors, Executive Directorate and Thematic Units. Our guiding principles are professional independence, transparency and accountability.",
+    "assemblyTitle": "General Assembly",
+    "assemblyText": "The highest decision-making body of the organization, composed of all active members. The Assembly sets strategic directions, approves the annual budget, and elects the members of the Board of Directors.",
+    "boardTitle": "Board of Directors",
+    "boardText": "The executive body that manages the day-to-day activities of the organization. The Board approves internal policies, supervises the implementation of programs, and ensures compliance with strategic objectives.",
+    "executiveTitle": "Executive Director",
+    "executiveText": "Responsible for coordinating the organization's activities and implementing the Board's decisions. The Executive Director represents the organization in relations with partners and external institutions.",
+    "unitsTitle": "Operational Units",
+    "unitsText": "Specialized departments that implement the organization's programs and projects. They include units for research, capacity development, communication, and financial administration.",
+    "legalTitle": "Legal Framework",
+    "legalText": "The Center's operations are based on Law no. 7850 of 29.07.1994 \"On the Civil Code of the Republic of Albania\", Law no. 8788 of 07.05.2001 \"On non-profit organizations\", and Law no. 80/2021 \"On the Registration of Non-Profit Organizations\", as well as applicable legislation, human rights principles, and its statute and program.",
+    "headquarters": "Headquarters",
+    "address": "\"Elbasanit\" St., No. 89, Ap. 22, Tirana",
+    "englishDesignation": "English designation",
+    "englishName": "\"IDEACT: Lab of Innovative Policies\" (IDEACT: LAB)",
+    "principlesTitle": "Core Principles",
+    "principle1": "Professional integrity",
+    "principle2": "Transparency in decision-making",
+    "principle3": "Public accountability",
+    "principle4": "Evidence-based approach",
+    "principle5": "Inclusion and equality",
+    "principle6": "Long-term impact"
+  },
+  "focus": {
+    "econDev": "Economic Development",
+    "socialCohesion": "Social Cohesion",
+    "governance": "Good Governance",
+    "education": "Education & Employment",
+    "environment": "Environment & Innovation",
+    "digitalization": "Digitalization"
+  },
+  "about": {
+    "title": "About us",
+    "overviewTitle": "General Overview",
+    "overviewText1": "IDEACT LAB is an independent research and advisory center established with the purpose of developing innovative, evidence-based public policies that contribute to sustainable social and economic development. The organization operates as a laboratory of ideas where academic research, public policy, and technology intersect to create practical and forward-looking solutions that address the challenges of modern societies in Albania and the region.",
+    "overviewText2": "IDEACT LAB combines academic expertise, policy innovation, and capacity building to support public institutions, businesses, civil society organizations, and local communities in their reform and modernization processes. At its core, the organization seeks to create an interdisciplinary environment where researchers, experts, and policymakers collaborate to design more effective, inclusive, and transparent public policies.",
+    "mission": "Mission",
+    "missionText": "IDEACT LAB's mission is to support sustainable economic and social development through applied research, public policy analysis, and the provision of evidence- and results-based technical assistance. The Center aims to strengthen the capacities of public institutions, organizations, and SMEs in the design, implementation, monitoring, and evaluation of development interventions, while promoting good governance, transparency, and accountability at both central and local levels.",
+    "vision": "Vision",
+    "visionText": "IDEACT LAB's vision is to become a leading center and reference point in Albania and the region for applied research, public policy, and impact-oriented interventions. The goal is to support public and private actors in making more informed decisions, developing more effective policies and programs, and creating sustainable value for institutions and communities.",
+    "objectives": "Strategic Objectives",
+    "objective1": "Research and policy analysis in key areas of governance, economics, education, and environment",
+    "objective2": "Design and evaluation of public strategies that enhance sustainable growth and social inclusion",
+    "objective3": "Promotion of innovation in governance through digital transformation and data-driven tools",
+    "objective4": "Capacity building and training for public servants, researchers, and civil society actors",
+    "objective5": "International cooperation and knowledge exchange with research institutes and policy networks",
+    "focusAreasTitle": "Fields of Activity",
+    "founders": "Founders",
+    "teamTitle": "Meet Our Team",
+    "teamSubtitle": "IDEACT LAB founders",
+    "teamElonaName": "Elona Gjika",
+    "teamElonaRole": "Co-Founder and Executive Director of IDEACT LAB – the Laboratory of Innovative Policies, with over 27 years of professional experience in the monitoring, evaluation, and management of public policies and programmes financed by the European Union and international donors.",
+    "teamElonaBio1": "She is a senior expert in public finance and financial governance systems, with solid experience in financial management and control, auditing, and institutional and performance assessments at both central and local government levels. Her expertise also includes the design and implementation of Results-Based Management (RBM) frameworks, monitoring and evaluation (M&E) systems, and donor reporting, as well as institutional capacity strengthening in strategic planning, medium-term budgeting, good governance, and public accountability. Throughout her career, Elona has been a core member and team leader of assignments delivering key assessments of Public Financial Management (PFM) systems, including PEFA assessments at central and sub-national level, fiduciary assessments, and the monitoring and costing of the PFM Strategy. She has played a significant role in reforms related to medium-term budget planning, strengthening public investment management, improving public internal financial control, and enhancing the transparency and efficiency of public expenditure. She has also provided technical assistance and on-the-job training to public administration staff, contributing to sustainable institutional capacities.",
+    "teamElonaBio2": "Prior to co-founding IDEACT LAB, she held senior and managerial positions at KPMG Albania, the World Bank Country Office in Albania, as well as in the private sector, managing multidisciplinary teams and high-impact projects. She has been a member of ACCA (Association of Chartered Certified Accountants) since 2007 and holds a Bachelor's degree in Business Administration from the University of Bari, Italy. At IDEACT LAB, Elona leads the organisation's strategic vision and analytical work, with the objective of promoting evidence-based and results-oriented public policies, and contributing to the development of stronger, more transparent and citizen-oriented institutions.",
+    "teamElonaEmail": "elona.gjika@ideactlab.org",
+    "teamEdliraName": "Edlira Ngjeci (Shima)",
+    "teamEdliraRole": "Co-Founder of IDEACT LAB and Senior Expert in Social Care/Social Protection, Child Protection, Child Rights, Women's Rights, Gender Equality and Social Inclusion, with extensive experience in planning, designing, implementing, advising, and monitoring/evaluating programmes for the public sector, intergovernmental institutions, and NGOs at local, national, and regional levels.",
+    "teamEdliraBio1": "Edlira has substantial experience in designing competitive project proposals for major donors, including the European Union and other international funding mechanisms, and in overseeing their implementation through results-based monitoring and evaluation. She has strong expertise in policy design and reform, advising governments and public institutions in the development and strengthening of legislation, national strategies, and regulatory frameworks aligned with the EU acquis and international standards. She has proven experience in advancing children's and women's rights to protection, care, participation, and association, and in supporting children and young people as active citizens through child-led initiatives, participatory research, evaluations, and advocacy.",
+    "teamEdliraBio2": "With Save the Children, she has focused on Child Rights Situation Analyses through participatory processes with children, youth, caregivers, civil society, and government. As Child Protection and Child Rights Governance Programme Manager, she was part of the Senior Management Team, developing programme guidance on children's civil rights, participation at national and local levels, and strengthening child protection systems. She has extensive experience in the design and delivery of training and capacity-building programmes with National Human Rights Institutions, and in leading multi-stakeholder initiatives and translating strategic priorities into impactful interventions. She holds a BA and MA in Social Work and a PhD on the Social Care System in Albania vs. social care models in Europe, with a focus on services for victims of violence.",
+    "teamEdliraEmail": "edlira.shima@ideactlab.org",
+    "board": "Board of Directors",
+    "boardText": "The Board of Directors consists of three members who must have high professional and moral integrity, and proven experience in various fields related to the Center's mission.",
+    "boardMemberRole": "Board Member",
+    "boardMember1Bio": "Olta QEJVANI is a lecturer of European Law at university since 2016 in Albania. She is recently graduated as PhD at Administrative Sciences at SNSPA - National School of Political Sciences and Administrative Studies, Bucharest, Romania, with a particular focus on local and regional initiatives in EU and Albanian local referendums approach. In addition, she has also been a PhD research fellow at Charles University, Faculty of Social Sciences, Institute of Political Studies during winter semester 2021-2022.\n\nShe has been working for ten years in three main areas: civil society, academic arena and public administration. Her experience at the Prime Minister's Office has strengthened her abilities to improve policies and laws for public administration legislation perspective, civil service management in specific. She is also a key expert in civil society organizations in Albania, contributing to citizens' rights towards institutions, youth rights and participation, and European integration. Olta is an experienced researcher at national and international level. She is the author of many articles on good governance, public administration, and Albanian pre-accession to the EU. Olta has represented Albania at the Congress of Local and Regional Authorities of the Council of Europe, Strasbourg, where her project \"Different local communities, same youth perspective\" was considered one of the best ideas on youth participation at local level.\n\nOlta's professional profile is characterised by positive and smart working solutions, working successfully as an independent researcher and practically in a team. Her dynamic skills support her role as lecturer and researcher, with key competencies such as: public speaking, drafting policy papers/reports/manuals, EU legislation, EU institutions, local government, civic initiatives, referendums, comparative studies, advocacy and networking, public administration decision-making, regional development, human rights, youth participation in decision-making, research-based projects, and writing and coordinating projects.",
+    "boardMember2Bio": "Neda Naumi is a seasoned Digital Transformation Leader with over 15 years of experience architecting complex change journeys for private enterprises and public institutions. Holding a Double Master of Science in Informatics and a professional background spanning Telecommunications, Retail, and Banking, she bridges the gap between technical complexity and strategic business objectives. Her work focuses on aligning technology, processes, and organizational change to deliver measurable impact. Her signature engagements include leading the end-to-end selection process and Proof-of-Concept (PoC) design for a digital-first banking platform, ensuring alignment between technical architecture and ambitious, market-leading strategic objectives. She has also spearheaded the assessment and implementation of Robotic Process Automation (RPA) and Business Process Re-engineering (BPR) frameworks, significantly optimizing front-office performance across the Adriatic region. In addition, she has led the strategic transformation of the region's largest bank from a product-centric legacy model to a customer-centric operating model, redesigning end-to-end processes and strengthening internal transformation capabilities. Her experience further includes advising the public sector by benchmarking national e-Government services against UN compliance standards, supporting both technical and user-experience alignment with international best practices.\n\nAs the digital landscape continues to evolve, Neda contributes as a strategic partner and subject-matter expert, supporting organizations that seek to transform technological disruption into a clear and sustainable competitive advantage.",
+    "boardMember3Bio": "Mr. Erjon Saraçi is an internationally certified Statutory Auditor, a member of the Association of Chartered Certified Accountants (ACCA), and licensed in Albania with the title AL (Statutory Auditor). Mr. Saraçi has nearly 20 years of extensive experience in the auditing and financial services industry, combined with involvement in advisory project management assignments focused on the strategic development of Albanian companies, within programmes financed by the European Bank for Reconstruction and Development (EBRD). He has also been engaged for many years as an external lecturer at the Faculty of Economics, University of Tirana, as well as at several private universities, delivering professional courses in International Financial Reporting Standards (IFRS), accounting, and auditing.\n\nMr. Saraçi is a member of the Governing Board and one of the co-founders of the \"Alliance of Independent Professionals\".",
+    "boardNote": "The Executive Director is appointed by the Board with a qualified majority (2/3 votes). Board term: 4 years.",
+    "legal": "Legal Framework"
+  },
+  "contact": {
+    "title": "Contact",
+    "contactUs": "Contact Us",
+    "contactText": "Contact us for more information via the organization's email",
+    "contactFormName": "Name",
+    "contactFormEmail": "Email",
+    "contactFormOrganization": "Organization",
+    "contactFormMessage": "Message",
+    "contactCta": "Send",
+    "contactFormSuccess": "Message sent. We will get back to you soon.",
+    "contactFormAccepted": "Request accepted.",
+    "contactFormError": "Something went wrong. Please try again or email us at info@ideactlab.org.",
+    "address": "Address",
+    "email": "Email",
+    "infoTitle": "Contact Information"
+  },
+  "footer": {
+    "tagline": "IDEACT: Lab of Innovative Policies",
+    "contactTitle": "Contact us",
+    "addressLabel": "Address",
+    "addressValue": "Elbasanit St., No. 89, Ap. 22\nTirana, Albania",
+    "locationTitle": "Location",
+    "viewOnMaps": "View on Google Maps",
+    "rights": "All rights reserved",
+    "navTitle": "Navigation",
+    "navHero": "Home",
+    "navMission": "Our Mission",
+    "navAbout": "About us",
+    "navWhatWeDo": "What we do",
+    "navHowWeWork": "How we work",
+    "navWhoWeWorkWith": "Who we work with",
+    "navTeam": "Meet our team",
+    "navBoard": "Board of Directors",
+    "navGovernance": "Governance",
+    "navContact": "Contact"
+  }
+}

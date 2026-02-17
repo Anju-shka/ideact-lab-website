@@ -1,0 +1,292 @@
+{
+  "nav": {
+    "home": "Faqja Kryesore",
+    "about": "Rreth nesh",
+    "governance": "Qeverisja",
+    "publications": "Publikime",
+    "news": "Lajme",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "IDEACT – Laboratori i Politikave Inovative",
+    "subtitle": "Politika publike, kërkim i aplikuar, menaxhim i bazuar në rezultate dhe asistencë teknike për zhvillim të qëndrueshëm.",
+    "description": "IDEACT LAB është një qendër kërkimore dhe këshillimore që mbështet institucione publike, organizatat, SME-të dhe partner zhvillimorë në hartimin, zbatimin dhe vlerësimin e ndërhyrjeve të bazuara në evidencë, rezultate dhe standarde ndërkombëtare. IDEACT LAB mbështet në forcimin e qeverisjes së mirë, kohezionit social dhe zhvillimit të qëndrueshëm përmes analizës së politikave, asistencës teknike dhe bashkëpunimeve strategjike.\n\nIDEACT LAB është një partner strategjik për politika më të mira, vendimmarrje të informuar dhe zhvillim të qëndrueshëm.",
+    "cta": "Mësoni më shumë për shërbimet tona"
+  },
+  "cta": {
+    "contact": "Na kontaktoni",
+    "readMore": "Lexo më shumë",
+    "download": "Shkarko PDF",
+    "clickPhoto": "Më shtyp"
+  },
+  "sections": {
+    "mission": "Misioni Ynë",
+    "missionTitle": "IDEACT LAB – Laboratori i Politikave Inovative",
+    "missionText": "IDEACT LAB është një qendër e pavarur kërkimore dhe këshillimore, e themeluar me qëllim të zhvillimit të politikave publike inovative, të bazuara në evidencë dhe që kontribuojnë në zhvillimin e qëndrueshëm social e ekonomik të vendit. Organizata operon si një laborator i ideve ku takohen analiza shkencore, politika publike dhe teknologjia, për të krijuar zgjidhje të reja që adresojnë sfidat e shoqërisë moderne shqiptare dhe rajonale.",
+    "missionParagraph1": "IDEACT LAB është një qendër kërkimore dhe këshillimore që mbështet institucione publike, organizatat, SME-të dhe partner zhvillimorë në hartimin, zbatimin dhe vlerësimin e ndërhyrjeve të bazuara në evidencë, rezultate dhe standarde ndërkombëtare.",
+    "missionParagraph2": "IDEACT LAB mbështet në forcimin e qeverisjes së mirë, kohezionit social dhe zhvillimit të qëndrueshëm përmes analizës së politikave, asistencës teknike dhe bashkëpunimeve strategjike.",
+    "missionParagraph3": "IDEACT LAB është një partner strategjik për politika më të mira, vendimmarrje të informuar dhe zhvillim të qëndrueshëm.",
+    "missionSubtext": "IDEACT LAB is an independent research and advisory center established with the purpose of developing innovative, evidence-based public policies that contribute to sustainable social and economic development.",
+    "aboutIntro": "IDEACT LAB është një organizatë e pavarur kërkimore dhe këshillimore që operon në ndërthurjen e kërkimit të aplikuar, politikave publike dhe praktikës zhvillimore. Përmes ekspertizës analitike, përvojës institucionale dhe bashkëpunimit ndërinstitucional, IDEACT LAB mbështet zhvillimin e zgjidhjeve të informuara dhe të zbatueshme për adresimin e sfidave ekonomike dhe sociale në Shqipëri dhe rajon, me fokus të qartë në ndikim dhe qëndrueshmëri afatgjatë.",
+    "aboutWeStandOut": "Ne dallohemi për:",
+    "aboutDiff1": "Ekspertizë të thelluar në politika dhe programe komplekse - Përvoja jonë përfshin bashkëpunimin me institucione publike dhe donatorë ndërkombëtarë në hartimin dhe vlerësimin e ndërhyrjeve strategjike.",
+    "aboutDiff2": "Qasje të bazuar në evidencë dhe standarde ndërkombëtare - Punojmë mbi analiza të strukturuara dhe praktika të provuara për të garantuar cilësi dhe besueshmëri.",
+    "aboutDiff3": "Orientim drejt ndikimit të matshëm dhe të qëndrueshëm - Fokusohemi në rezultate afatgjata që krijojnë vlerë për institucionet dhe komunitetet.",
+    "aboutDiff4": "Partneritet dhe bashkëpunim ndërinstitucional - Ndërtojmë marrëdhënie të qëndrueshme me aktorë publikë dhe privatë për të nxitur zgjidhje efektive dhe të koordinuara.",
+    "aboutDiff5": "Profesionalizëm dhe integritet në çdo angazhim - Veprojmë sipas standardeve më të larta profesionale, duke garantuar transparencë dhe përgjegjshmëri.",
+    "aboutMissionTitle": "Misioni",
+    "aboutMissionText": "IDEACT LAB ka për mision të mbështesë zhvillimin e qëndrueshëm ekonomik dhe social përmes kërkimit të aplikuar, analizës së politikave publike dhe ofrimit të asistencës teknike të bazuar në evidencë dhe rezultate. Qendra synon të forcojë kapacitetet e institucioneve publike, organizatave dhe SME-ve në hartimin, zbatimin, monitorimin dhe vlerësimin e ndërhyrjeve zhvillimore, duke promovuar qeverisje të mirë, transparencë dhe llogaridhënie në nivel qendror dhe vendor.",
+    "aboutCta": "Rreth nesh",
+    "visionTitle": "Vizioni dhe Objektivat Strategjikë",
+    "visionSubtitle": "Drejtimi strategjik dhe qëllimet e organizatës sonë",
+    "focusAreasTitle": "Fushat Kryesore",
+    "whatWeDoTitle": "ÇFARË BËJMË",
+    "publicationsTitle": "Publikime",
+    "newsTitle": "Lajme",
+    "latestPublications": "Publikime të Fundit",
+    "latestNews": "Lajmet e Fundit"
+  },
+  "publications": {
+    "title": "Publikime",
+    "pages": "faqe",
+    "filterByYear": "Filtro sipas vitit",
+    "all": "Të gjitha"
+  },
+  "news": {
+    "title": "Lajme",
+    "category": {
+      "project": "Projekt i ri",
+      "workshop": "Workshop",
+      "announcement": "Njoftim"
+    }
+  },
+  "whatWeDo": {
+    "intro1": "IDEACT LAB ofron shërbime kërkimore dhe këshillimore për aktorë publikë dhe privatë, duke ndihmuar në transformimin e prioriteteve strategjike në politika, programe dhe projekte të zbatueshme. Qasja e IDEACT LAB bazohet në analizë, bashkëpunim dhe orientim drejt rezultateve.",
+    "intro2": "IDEACT LAB realizon studime, vlerësime dhe analiza të aplikueshme që mbështesin vendimmarrjen e informuar dhe hartimin e politikave efektive në nivel qendror dhe vendor.",
+    "pillar1": {
+      "title": "Mbështetje institucionale dhe politika publike",
+      "description": "Mbështesim institucionet e qeverisjes qendrore dhe vendore në hartimin, zbatimin, monitorimin dhe vlerësimin e politikave dhe strategjive publike, duke promovuar transparencë, llogaridhënie, performancë institucionale dhe efektivitet të zbatimit.",
+      "includes": "analiza strategjike dhe vlerësime politike\nsisteme monitorimi dhe vlerësimi të strategjive\npërgatitje të planeve vendore dhe dokumenteve politike\nasistencë teknike dhe ngritje kapacitetesh institucionale",
+      "cta": "Zbuloni shërbimet tona në politikat publike dhe qeverisje e mirë"
+    },
+    "pillar2": {
+      "title": "Menaxhim i bazuar në rezultate (RBM) dhe vlerësim",
+      "description": "Ndihmojmë organizata dhe institucione të projektojnë, menaxhojnë dhe vlerësojnë ndërhyrje të orientuara drejt rezultateve, në përputhje me praktikat më të mira ndërkombëtare.",
+      "includes": "strukturim të kuadrit logjik dhe \"Teoria e ndryshimit\" (Theory of Change)\npërcaktim të treguesve të përformancës\nngritje të sistemeve të monitorimit dhe vlerësimit\nraportim i bazuar në rezultate",
+      "cta": "Mësoni më shumë si punojmë me RBM dhe vlerësim"
+    },
+    "pillar3": {
+      "title": "Programe dhe projekte të financuara nga donatorë",
+      "description": "IDEACT LAB mbështet partnerët përgjatë gjithë ciklit të projekteve nga konceptimi deri te vlerësimi, përfshirë projektet e financuara nga Bashkimi Evropian dhe donatorë të tjerë ndërkombëtarë, duke garantuar cilësi, përputhshmëri dhe ndikim të qëndrueshëm.",
+      "includes": "përgatitje aplikimesh për thirrje konkurruese\nhartim të përmbajtjes së projektit dhe ndërtim të strukturës së tij\nasistencë për zbatim dhe raportim teknik dhe financiar\nmbështetje për të siguruar përputhshmëri me procedurat e donatorëve",
+      "cta": "Mësoni më shumë për shërbime për programe dhe projekte të financuara nga donatorë"
+    },
+    "pillar4": {
+      "title": "Kohezion social dhe zhvillim i qëndrueshëm",
+      "description": "IDEACT LAB harton dhe mbështet ndërhyrje që forcojnë përfshirjen sociale dhe përmirësimin e kushteve të jetesës në komunitet, duke kontribuar në politika më gjithëpërfshirëse dhe zhvillim të barabartë. IDEACT LAB bashkëpunon me institucione publike, organizata dhe partnerë për të zhvilluar programe dhe nisma të bazuara në evidencë që adresojnë sfidat sociale dhe nxisin qëndrueshmërinë afatgjatë.",
+      "includes": "kërkim dhe analiza mbi çështje sociale dhe zhvillimore\nhartim dhe vlerësim ndërhyrjesh sociale dhe komunitare\nasistencë teknike për programe të përfshirjes sociale\nngritje kapacitetesh për institucione dhe organizata\nlehtësim të bashkëpunimit dhe dialogut me komunitetin",
+      "cta": "Mësoni më shumë për shërbime për kohezion social dhe zhvillim të qëndrueshëm"
+    },
+    "pillar5": {
+      "title": "Inovacion, sipërmarrje dhe qasje në financim",
+      "description": "IDEACT LAB mbështet zhvillimin e inovacionit, sipërmarrjes dhe konkurrueshmërisë ekonomike përmes kërkimit të aplikuar, asistencës teknike dhe lehtësimit të qasjes në financim. IDEACT LAB punon me ndërmarrjet e vogla dhe të mesme (NVM), startup-e, institucione dhe partnerë zhvillimorë për të forcuar kapacitetet e aktorëve ekonomikë dhe për të nxitur ekosisteme inovative që kontribuojnë në zhvillimin e qëndrueshëm.",
+      "includes": "kërkim dhe analiza mbi inovacionin dhe zhvillimin ekonomik\nhartim projektesh dhe iniciativash inovatore\nasistencë teknike për aplikime në programe financimi\nmbështetje për NVM dhe startup-e në përmbushjen e kërkesave të programeve të BE-së dhe donatorëve të tjerë\norientim dhe përgatitje e dokumentacionit teknik\nngritje kapacitetesh për menaxhimin dhe zbatimin e projekteve\nndërmjetësim dhe lehtësim bashkëpunimesh ndërmjet sipërmarrjeve, institucioneve dhe partnerëve",
+      "cta": "Mësoni më shumë për shërbime për inovacion, sipërmarrje dhe akses në financim"
+    },
+    "sectionCta": "Mësoni më shumë për shërbimet tona"
+  },
+  "howWeWork": {
+    "title": "Si punojmë",
+    "intro": "Qasja e IDEACT LAB bazohet në një metodologji të strukturuar dhe të orientuar drejt ndikimit afatgjatë. Ne kombinojmë kërkimin e aplikuar, analizën e politikave dhe ekspertizën teknike për të zhvilluar ndërhyrje efektive, të zbatueshme dhe të qëndrueshme. IDEACT LAB punon në partneritet të ngushtë me institucionet dhe aktorët përkatës për të siguruar që çdo ndërhyrje të jetë e informuar nga evidenca, e përshtatur me kontekstin dhe në përputhje me praktikat më të mira ndërkombëtare.",
+    "clickForMore": "Shtyp për më shumë",
+    "clickForLess": "Tërhiqe lart",
+    "item1": "Analizë e bazuar në evidencë",
+    "item1Desc": "Zhvillojmë analiza të thelluara të nevojave, kapaciteteve institucionale dhe faktorëve kontekstualë për të garantuar ndërhyrje të rëndësishme dhe të informuara.",
+    "item2": "Hartim strategjik i ndërhyrjeve",
+    "item2Desc": "Ndërtojmë politika, programe dhe projekte përmes kornizave të njohura ndërkombëtarisht si Kuadri Logjik i Ndërhyrjes (Logical Framework) dhe Teoria e Ndryshimit (Theory of Change), duke siguruar lidhje logjike dhe orientim drejt rezultateve afatgjata.",
+    "item3": "Asistencë teknike dhe forcim kapacitetesh",
+    "item3Desc": "Ofrojmë ekspertizë teknike dhe mbështesim partnerët në zhvillimin e kapaciteteve të tyre për të siguruar zbatim cilësor dhe efektiv.",
+    "item4": "Monitorim, vlerësim dhe raportim",
+    "item4Desc": "Vendosim sisteme monitorimi, raportimi dhe vlerësimi në përputhje me standardet ndërkombëtare, duke nxitur të nxënit institucional dhe përmirësimin e vazhdueshëm.",
+    "item5": "Partneritet dhe pronësi locale",
+    "item5Desc": "Angazhojmë aktorët kyç përgjatë gjithë procesit për të forcuar partneritetet, për të nxitur përfshirjen e tyre dhe për të garantuar qëndrueshmëri afatgjatë.",
+    "item6": "Të orientuar drejt ndikimit",
+    "item6Desc": "Në IDEACT LAB synojmë të krijojmë vlerë të qëndrueshme përmes ndërhyrjeve që prodhojnë rezultate të matshme dhe kontribuojnë në përmirësimin e politikave dhe praktikave institucionale.",
+    "closing": "Kjo qasje i mundëson IDEACT LAB të kontribuojë në zhvillimin e politikave dhe ndërhyrjeve që prodhojnë rezultate të qëndrueshme dhe vlerë afatgjatë për institucionet dhe komunitetet.",
+    "cta": "Mësoni më shumë për qasjen tonë të punës"
+  },
+  "whoWeWorkWith": {
+    "title": "Me kë punojmë",
+    "intro": "IDEACT LAB bashkëpunon me një gamë të gjerë partnerësh publikë dhe privatë për të mbështetur zhvillimin e politikave efektive dhe ndërhyrjeve me ndikim të qëndrueshëm.",
+    "clickForMore": "Shtyp për më shumë",
+    "item1Title": "Institucione të qeverisjes qendrore dhe vendore",
+    "item1Desc": "Mbështesim institucionet publike në hartimin, zbatimin dhe vlerësimin e politikave, forcimin e kapaciteteve dhe përmirësimin e proceseve vendimmarrëse.",
+    "item2Title": "Organizata të shoqërisë civile dhe fondacione",
+    "item2Desc": "Bashkëpunojmë me organizata dhe fondacione për të zhvilluar programe dhe iniciativa të bazuara në evidencë që kontribuojnë në zhvillim social dhe institucional.",
+    "item3Title": "Donatorë dhe partnerë zhvillimorë ndërkombëtarë",
+    "item3Desc": "Angazhohemi me donatorë bilateralë dhe multilateralë për të mbështetur hartimin dhe zbatimin e programeve që adresojnë prioritete zhvillimore në nivel kombëtar dhe rajonal.",
+    "item4Title": "Institucione akademike dhe kërkimore",
+    "item4Desc": "Bashkëpunojmë me institucione akademike dhe kërkimore për të nxitur prodhimin e njohurive dhe për të forcuar lidhjen midis kërkimit dhe politikëbërjes.",
+    "item5Title": "SME dhe aktorë të inovacionit",
+    "item5Desc": "Mbështesim aktorët ekonomikë në zhvillimin e nismave inovatore dhe qasjen në financim, duke kontribuar në rritjen ekonomike dhe konkurrueshmërinë.",
+    "closing": "IDEACT LAB është një partner strategjik për politika më të mira dhe vendimmarrje të informuar.",
+    "cta": "Me kë bashkëpunojmë"
+  },
+  "focusAreas": {
+    "economic": {
+      "title": "Zhvillimi Ekonomik",
+      "description": "IDEACT LAB kontribuon në hartimin e politikave ekonomike që nxisin konkurrueshmërinë, investimet e qëndrueshme dhe zhvillimin rajonal. Përmes kërkimeve empirike, analizon strukturën ekonomike kombëtare dhe ofron rekomandime për reforma efektive."
+    },
+    "social": {
+      "title": "Kohezioni Social",
+      "description": "Promovon politika gjithëpërfshirëse për integrimin social dhe fuqizimin e grupeve vulnerabël. Qasja e saj bazohet në barazi, solidaritet dhe pjesëmarrje aktive në proceset publike."
+    },
+    "governance": {
+      "title": "Qeverisja e Mirë",
+      "description": "Mbështet transparencën, përgjegjshmërinë dhe efikasitetin institucional përmes analizave të politikave, matjes së performancës dhe nxitjes së integritetit publik. Përfshin edhe zhvillimin e mekanizmave për monitorim dhe pjesëmarrje qytetare."
+    },
+    "education": {
+      "title": "Arsimi dhe Punësimi",
+      "description": "Analizon sistemin arsimor dhe tregun e punës, duke propozuar politika për përmirësimin e cilësisë së arsimit, trajnimit profesional dhe zhvillimit të kapitalit njerëzor."
+    },
+    "environment": {
+      "title": "Mjedisi dhe Inovacioni",
+      "description": "Promovon politika të qëndrueshme mjedisore dhe projekte inovative për mbrojtjen e burimeve natyrore. Fokusohet në menaxhimin e mbetjeve, energjinë e rinovueshme dhe zhvillimin e gjelbër."
+    },
+    "digitalization": {
+      "title": "Digjitalizimi",
+      "description": "Kërkon të integrojë teknologjinë në qeverisje përmes transformimit digjital, të dhënave të hapura dhe inovacionit publik. Synon që institucionet publike të bëhen më efikase dhe më të qasshme për qytetarët."
+    }
+  },
+  "vision": {
+    "title": "Vizioni",
+    "description": "Vizioni i IDEACT LAB është të shndërrohet në një qendër me rol udhëheqes dhe pikë reference në Shqipëri dhe rajon për kërkimin e aplikuar, politikat publike dhe ndërhyrjet e orientuara drejt ndikimit. Synimi është të mbështeten aktorët publikë dhe privatë në marrjen e vendimeve më të informuara, ndërtimin e politikave dhe programeve më efektive dhe krijimin e vlerës së qëndrueshme për institucionet dhe komunitetet."
+  },
+  "values": {
+    "title": "Vlerat",
+    "intro": "IDEACT LAB udhëhiqet nga një grup vlerash që reflektojnë angazhimin për profesionalizëm, integritet dhe ndikim afatgjatë.",
+    "item1": "Qasje e bazuar në evidencë - Besojmë se politikat dhe ndërhyrjet efektive ndërtohen mbi analiza të thelluara, të dhëna të besueshme dhe procese të vazhdueshme vlerësimi.",
+    "item2": "Integritet dhe transparencë - Veprojmë me ndershmëri, profesionalizëm dhe përgjegjshmëri në çdo bashkëpunim dhe proces.",
+    "item3": "Profesionalizëm - Punojmë sipas standardeve më të larta profesionale, duke garantuar cilësi dhe besueshmëri në çdo angazhim.",
+    "item4": "Fokus tek ndikimi - Promovojmë qasje të orientuara drejt rezultateve dhe ndikimit të matshëm për institucionet dhe komunitetet.",
+    "item5": "Bashkëpunim dhe partneritet - Punojmë ngushtësisht me institucione publike, organizata, partnerë zhvillimorë dhe aktorë të tjerë për të ndërtuar zgjidhje të qëndrueshme.",
+    "item6": "Përfshirje dhe barazi - Mbështesim qasje gjithëpërfshirëse që respektojnë diversitetin, barazinë gjinore dhe të drejtat e njeriut."
+  },
+  "objectives": {
+    "title": "Objektivat Strategjikë",
+    "item1": "Kërkim shkencor dhe analizë të politikave publike në fusha si qeverisja, ekonomia, arsimi, punësimi dhe mjedisi",
+    "item2": "Hartim dhe vlerësim strategjish për zhvillim të qëndrueshëm social dhe ekonomik",
+    "item3": "Nxitje të inovacionit në administratë publike përmes dixhitalizimit dhe menaxhimit të të dhënave",
+    "item4": "Zhvillim të kapaciteteve për ekspertë, institucione dhe organizata",
+    "item5": "Ndërtim të urave të bashkëpunimit ndërkombëtar, për shkëmbim përvojash dhe promovim të politikave të mira"
+  },
+  "governance": {
+    "title": "Qeverisja",
+    "subtitle": "Struktura organizative dhe parimet e qeverisjes së mirë",
+    "structureTitle": "Struktura Organizative",
+    "structureText": "IDEACT LAB operon me Asamblenë e Përgjithshme, Bordin e Drejtorëve, Drejtorinë Ekzekutive dhe Njësitë Tematike. Parimet tona janë pavarësia profesionale, transparenca dhe përgjegjshmëria.",
+    "assemblyTitle": "Asambleja e Përgjithshme",
+    "assemblyText": "Organi më i lartë vendimarrës i organizatës, i përbërë nga të gjithë anëtarët aktivë. Asambleja vendos për drejtimet strategjike, miraton buxhetin vjetor dhe zgjedh anëtarët e Bordit të Drejtorëve.",
+    "boardTitle": "Bordi i Drejtorëve",
+    "boardText": "Organi ekzekutiv që menaxhon aktivitetet e përditshme të organizatës. Bordi miraton politikave të brendshme, supervizon implementimin e programeve dhe siguron përputhshmërinë me objektivat strategjike.",
+    "executiveTitle": "Drejtori Ekzekutiv",
+    "executiveText": "Përgjegjës për koordinimin e aktiviteteve të organizatës dhe implementimin e vendimeve të Bordit. Drejtori Ekzekutiv përfaqëson organizatën në marrëdhëniet me partnerët dhe institucionet e jashtme.",
+    "unitsTitle": "Njësitë Operative",
+    "unitsText": "Departamentet specializuese që implementojnë programet dhe projektet e organizatës. Përfshijnë njësitë për kërkime, zhvillim kapacitetesh, komunikim dhe administrim financiar.",
+    "legalTitle": "Baza Ligjore",
+    "legalText": "Veprimtaria e Qendrës bazohet në Ligjin nr. 7850, datë 29.07.1994 \"Për Kodin Civil të Republikës së Shqipërisë\", ligjin nr. 8788, datë 07.05.2001 \"Për organizatat jo-fitimprurëse\", dhe ligjin nr. 80/2021 \"Për Regjistrimin e Organizatave Jo-fitimprurëse\" si dhe në legislacionin në fuqi, në parimet e të drejtave të njeriut, në statutin dhe programin e saj.",
+    "headquarters": "Selia",
+    "address": "Rr. e \"Elbasanit\", P 89, Ap.22, Tiranë",
+    "englishDesignation": "Emërtimi në gjuhën angleze",
+    "englishName": "\"IDEACT: Lab of Innovative Policies\" (IDEACT: LAB)",
+    "principlesTitle": "Parimet Udhëheqëse",
+    "principle1": "Integritet profesional",
+    "principle2": "Transparencë në vendimmarrje",
+    "principle3": "Përgjegjshmëri ndaj publikut",
+    "principle4": "Bazuar në evidenca",
+    "principle5": "Përfshirje dhe barazi",
+    "principle6": "Ndikim afatgjatë"
+  },
+  "focus": {
+    "econDev": "Zhvillim Ekonomik",
+    "socialCohesion": "Kohezion Social",
+    "governance": "Qeverisje e Mirë",
+    "education": "Arsimi & Punësimi",
+    "environment": "Mjedisi & Inovacioni",
+    "digitalization": "Digjitalizimi"
+  },
+  "about": {
+    "title": "Rreth nesh",
+    "overviewTitle": "Përshkrimi i Përgjithshëm",
+    "overviewText1": "IDEACT LAB është një qendër e pavarur kërkimore dhe këshillimore, e themeluar me qëllim të zhvillimit të politikave publike inovative, të bazuara në evidencë dhe që kontribuojnë në zhvillimin e qëndrueshëm social e ekonomik të vendit. Organizata operon si një laborator i ideve ku takohen analiza shkencore, politika publike dhe teknologjia, për të krijuar zgjidhje të reja që adresojnë sfidat e shoqërisë moderne shqiptare dhe rajonale.",
+    "overviewText2": "IDEACT LAB ndërthur kërkimin akademik, inovacionin politik, dhe ndërtimin e kapaciteteve për të mbështetur institucione publike, biznese, organizata të shoqërisë civile dhe komunitete vendore në procesin e reformimit dhe modernizimit të qeverisjes. Në thelb, ajo synon të krijojë një mjedis bashkëpunimi ndërdisiplinor ku ekspertët, studiuesit dhe politikëbërësit punojnë së bashku për politika më efektive dhe gjithëpërfshirëse.",
+    "mission": "Misioni",
+    "missionText": "Misioni i IDEACT LAB është të nxisë krijimin e politikave publike të mençura, transparente dhe inovative, përmes kërkimit shkencor, analizës së politikave, zhvillimit të njohurive dhe promovimit të praktikave të mira qeverisëse. Organizata e sheh kërkimin si motor të ndryshimit shoqëror, ku rezultatet shkencore kthehen në politika të prekshme që rrisin cilësinë e jetës dhe forcojnë demokracinë.",
+    "vision": "Vizioni",
+    "visionText": "Të ndërtojë një shoqëri që qeveriset nga evidenca dhe inovacioni, ku politikat publike janë të përfshira, të qëndrueshme dhe kontribuojnë në zhvillimin gjithëpërfshirës të çdo individi. Vizioni i IDEACT LAB është që Shqipëria dhe rajoni të zhvillojnë institucione publike të bazuara në profesionalizëm, transparencë dhe integritet.",
+    "objectives": "Objektivat Strategjikë",
+    "objective1": "Kërkim shkencor dhe analizë të politikave publike në fusha si qeverisja, ekonomia, arsimi, punësimi dhe mjedisi",
+    "objective2": "Hartim dhe vlerësim strategjish për zhvillim të qëndrueshëm social dhe ekonomik",
+    "objective3": "Nxitje të inovacionit në administratë publike përmes dixhitalizimit dhe menaxhimit të të dhënave",
+    "objective4": "Zhvillim të kapaciteteve për ekspertë, institucione dhe organizata",
+    "objective5": "Ndërtim të urave të bashkëpunimit ndërkombëtar, për shkëmbim përvojash dhe promovim të politikave të mira",
+    "focusAreasTitle": "Fushat e Veprimtarisë",
+    "founders": "Themeluesit",
+    "teamTitle": "Njihuni me ekipin tonë",
+    "teamSubtitle": "Fondatorët e IDEACT LAB",
+    "teamElonaName": "Elona Gjika",
+    "teamElonaRole": "Bashkëthemeluese dhe Drejtoreshë Ekzekutive e IDEACT LAB – Laboratori i Politikave Inovative, me mbi 27 vite përvojë profesionale në monitorimin, vlerësimin dhe menaxhimin e politikave publike dhe programeve të financuara nga Bashkimi Evropian dhe donatorë ndërkombëtarë.",
+    "teamElonaBio1": "Ajo është eksperte e lartë në financat publike dhe sistemet e qeverisjes financiare, me përvojë të konsoliduar në menaxhimin financiar dhe kontrollin, auditimin, si dhe vlerësimet institucionale dhe të performancës në nivel qendror dhe vendor. Ekspertiza e saj përfshin gjithashtu projektimin dhe zbatimin e kornizave të Menaxhimit të Bazuar në Rezultate (RBM), monitorimit dhe vlerësimit (M&E) dhe raportimit për donatorët, si dhe forcimin e kapaciteteve institucionale në planifikimin strategjik, buxhetimin afatmesëm, qeverisjen e mirë dhe llogaridhënien publike. Gjatë karrierës së saj, Elona ka qenë pjesë dhe drejtuese e ekipeve që kanë realizuar vlerësime kyçe të sistemit të Menaxhimit të Financave Publike (PFM), përfshirë PEFA për qeverisjen qendrore dhe vendore, vlerësime fiduciare, si dhe monitorimin dhe kostimin e Strategjisë së PFM. Elona ka luajtur një rol të rëndësishëm në reformimin e planifikimit buxhetor afatmesëm, forcimin e menaxhimit të investimeve publike, përmirësimin e kontrollit të brendshëm financiar publik dhe rritjen e transparencës dhe eficiencës së shpenzimeve publike. Ajo ka ofruar gjithashtu asistencë teknike dhe trajnim on-the-job për stafet e institucioneve publike, duke ndërtuar kapacitete të qëndrueshme institucionale.",
+    "teamElonaBio2": "Përpara themelimit të IDEACT LAB, ajo ka mbajtur pozicione drejtuese në KPMG Albania, Misionin e Bankës Botërore në Shqipëri, si dhe në sektorin privat, duke menaxhuar ekipe multidisiplinare dhe projekte me ndikim të lartë. Ajo është anëtare e ACCA (Association of Chartered Certified Accountants) që prej vitit 2007 dhe e diplomuar në Administrim Biznesi në Universitetin e Barit, Itali. Në IDEACT LAB, Elona drejton vizionin strategjik dhe punën analitike të organizatës, duke synuar zhvillimin e politikave publike të bazuara në evidencë, rezultate dhe standarde ndërkombëtare, si dhe ndërtimin e institucioneve më të forta, transparente dhe të orientuara drejt qytetarëve.",
+    "teamElonaEmail": "elona.gjika@ideactlab.org",
+    "teamEdliraName": "Edlira Ngjeci (Shima)",
+    "teamEdliraRole": "Bashkëthemeluese e IDEACT LAB dhe eksperte e lartë në Kujdesin Social/Mbrojtjen Sociale, Mbrojtjen e Fëmijëve, të Drejtat e Fëmijëve dhe të Grave, Barazinë Gjinore dhe Përfshirjen sociale, me përvojë të gjerë në planifikimin, hartimin, zbatimin, këshillimin dhe monitorimin/vlerësimin e programeve për sektorin publik, institucionet ndërqeveritare dhe OJQ-të në nivel lokal, kombëtar dhe rajonal.",
+    "teamEdliraBio1": "Edlira ka përvojë të konsiderueshme në hartimin e propozimeve konkurruese për donatorë të mëdhenj, përfshirë Bashkimin Evropian dhe mekanizma të tjerë ndërkombëtarë financimi, si dhe në mbikëqyrjen e zbatimit të tyre përmes qasjeve të monitorimit dhe vlerësimit të bazuara në rezultate. Ajo ka ekspertizë të fortë në hartimin dhe reformimin e politikave, duke këshilluar qeveritë dhe institucionet publike në zhvillimin e legjislacionit, strategjive kombëtare dhe kuadrove rregullatore në përputhje me acquis-in e BE-së dhe standardet ndërkombëtare. Ajo ka përvojë të dëshmuar në avancimin e të drejtave të fëmijëve dhe grave për mbrojtje, kujdes, pjesëmarrje dhe anëtarësim, dhe në mbështetjen e fëmijëve dhe të rinjve si qytetarë aktivë përmes iniciativave të udhëhequra nga fëmijët, kërkimeve pjesëmarrëse, vlerësimeve dhe advokimit.",
+    "teamEdliraBio2": "Gjatë përvojës së saj me Save the Children, ajo është fokusuar në Analizën e Situatës së të Drejtave të Fëmijëve përmes proceseve pjesëmarrëse me fëmijët, të rinjtë, kujdestarët, shoqërinë civile dhe qeverinë. Si Menaxhere e Programit për Mbrojtjen e Fëmijëve dhe Qeverisjen e të Drejtave të Fëmijës, ajo ka qenë pjesë e Ekipit të Menaxhimit të Lartë, duke kontribuar në zhvillimin e programeve për të drejtat civile të fëmijëve, pjesëmarrjen në nivel kombëtar dhe lokal dhe forcimin e sistemit të mbrojtjes së fëmijëve. Ajo ka përvojë të gjerë në hartimin dhe ofrimin e programeve të trajnimit dhe ngritjes së kapaciteteve me institucionet kombëtare të të drejtave të njeriut, dhe në drejtimin e nismave me shumë aktorë dhe përkthimin e prioriteteve strategjike në ndërhyrje me ndikim. Ajo ka përfunduar studimet Bachelor dhe Master në Punë Sociale dhe mban një doktoraturë mbi sistemin e kujdesit social në Shqipëri kundrejt modeleve në Europë, me fokus në shërbimet për viktimat e dhunës.",
+    "teamEdliraEmail": "edlira.shima@ideactlab.org",
+    "board": "Bordi i Drejtorëve",
+    "boardText": "Bordi i Drejtorëve përbëhet nga tre anëtarë të cilët duhet të gëzojnë integritet të lartë profesional dhe moral, dhe të kenë përvojë të dëshmuar në fusha të ndryshme që lidhen me qëllimin e Qendrës.",
+    "boardMemberRole": "Anëtare e Bordit të Drejtorëve",
+    "boardMember1Bio": "Olta Qejvani është lektore e së Drejtës Evropiane në universitet që prej vitit 2016. Ajo ka përfunduar së fundmi studimet e Doktoraturës (PhD) në Shkenca Administrative në SNSPA – Shkolla Kombëtare e Studimeve Politike dhe Administrative, Bukuresht, Rumani, me fokus të veçantë në iniciativat vendore dhe rajonale në Bashkimin Evropian dhe qasjen ndaj referendumeve vendore në Shqipëri. Gjithashtu, gjatë semestrit 2021–2022, ka qenë PhD Research Fellow në Universitetin Charles, Fakulteti i Shkencave Sociale, Instituti i Studimeve Politike.\n\nAjo ka mbi dhjetë vite përvojë profesionale në tre fusha kryesore: shoqëria civile, akademia dhe administrata publike. Përvoja e saj në Zyrën e Kryeministrit ka forcuar aftësitë e saj në përmirësimin e politikave dhe legjislacionit të administratës publike, veçanërisht në menaxhimin e shërbimit civil. Paralelisht, ajo është një eksperte e rëndesishme në sektorin e organizatave të shoqërisë civile në Shqipëri, duke kontribuar në forcimin e të drejtave të qytetarëve përballë institucioneve, të drejtave të të rinjve dhe pjesëmarrjes qytetare, si dhe në procesin e integrimit evropian. Olta është gjithashtu një studijuese me përvojë në nivel kombëtar dhe ndërkombëtar, autore e disa artikujve mbi qeverisjen e mirë, administratën publike dhe procesin e para-anëtarësimit të Shqipërisë në Bashkimin Evropian. Ajo ka përfaqësuar Shqipërinë në Kongresin e Autoriteteve Lokale dhe Rajonale të Këshillit të Evropës në Strasburg, ku projekti i saj \"Different local communities, same youth perspective\" u vlerësua si një nga idetë më të mira në fushën e pjesëmarrjes rinore në nivel vendor.\n\nProfili profesional i Oltës karakterizohet nga një qasje pozitive dhe zgjidhje inteligjente në punë, duke qenë e suksesshme si studiuese e pavarur dhe njëkohësisht shumë efektive në punën në grup. Aftësitë e saj dinamike përfshijnë, ndër të tjera: komunikim publik, hartim të dokumenteve të politikave, raporteve dhe manualeve, legjislacionin dhe institucionet e BE-së, qeverisjen vendore, iniciativat qytetare, referendumet, studime krahasuese, avokaci dhe rrjetëzim, vendimmarrje në administratën publike, zhvillim rajonal, të drejtat e njeriut, pjesëmarrje rinore në vendimmarrje, si dhe zhvillim, shkrim dhe koordinim projektesh të bazuara në kërkim.",
+    "boardMember2Bio": "Neda Naumi është një lidere me përvojë në Transformimin Dixhital, me mbi 15 vite eksperiencë në projektimin dhe drejtimin e proceseve komplekse të ndryshimit për ndërmarrje private dhe institucione publike. Ajo zoteron një Master të dyfishtë shkencor në Informatikë dhe ka një përvojë profesionale që përfshin sektorët e Telekomunikacionit, Tregtisë me Pakicë dhe Bankave, duke ndërthurur kompleksitetin teknik me objektivat strategjike të biznesit. Puna e saj fokusohet në harmonizimin e teknologjisë, proceseve dhe ndryshimit organizativ për të gjeneruar ndikim të matshëm. Angazhimet e saj kryesore përfshijnë drejtimin e procesit të përzgjedhjes dhe hartimin e Proof-of-Concept (PoC) për një platformë bankare \"digital-first\", duke siguruar përputhjen midis arkitekturës teknike dhe objektivave strategjike për të qenë një lider në treg. Ajo ka udhëhequr gjithashtu vlerësimin dhe zbatimin e kornizave të automatizimit të proceseve robotike dhe riorganizimit të proceseve të biznesit, duke optimizuar ndjeshëm performancën e shërbimit të klientit në rajonin adriatik. Përveç kësaj, ajo ka drejtuar transformimin strategjik të bankës më të madhe në rajon nga një model tradicional i orientuar drejt produkteve në një model operimi të orientuar drejt klientit, duke ridizajnuar të gjitha proceset dhe duke forcuar kapacitetet e brendshme për transformim. Përvoja e saj përfshin gjithashtu këshillimin e sektorit publik, përmes krahasimit (benchmarking) të shërbimeve kombëtare të e-Government sipas standardeve të përputhshmërisë së OKB-së, duke mbështetur përafrimin teknik dhe të përvojës së përdoruesit me praktikat më të mira ndërkombëtare.\n\nNdërsa peizazhi dixhital vazhdon të evoluojë, Neda kontribuon si partnere strategjike dhe eksperte e fushës, duke mbështetur organizatat që synojnë ta shndërrojnë mungesën në aplikimin e teknologjisë në një avantazh konkurrues të qartë dhe të qëndrueshëm.",
+    "boardMember3Bio": "Z. Erjon Saraçi është Partner i firmës E.S Financial Advisory sh.p.k. dhe Ekspert Auditues Ligjor i certifikuar ndërkombëtarisht në Organizatën ACCA (Association of Chartered Certified Accountants) dhe në Shqipëri me titullin AL (Auditues Ligjor). Z. Saraçi ka një eksperiencë të gjerë në industrinë e auditimit dhe shërbimeve financiare prej gati 20 vjetësh, e kombinuar me angazhime në menaxhim projektesh këshillimore për zhvillimin strategjik të kompanive shqiptare, në kuadër të programeve të financuara nga Banka Europiane për Rindërtim dhe Zhvillim (EBRD).\n\nErjoni është angazhuar gjithashtu si pedagog i jashtëm prej shumë vitesh në Universitetin e Tiranës, Fakulteti Ekonomik, dhe në disa universitete jo publike, duke zhvilluar lëndët profesionale të SNRF (standarteve ndërkombëtare të raportimit financiar), të kontabilitetit dhe auditimit.\n\nErjoni është anëtar i Këshillit të Drejtimit dhe një nga bashkë-themeluesit e \"Aleancës së Profesionistëve të Lirë\".",
+    "boardNote": "Drejtori Ekzekutiv emërohet nga Bordi me shumicë të cilësuar (2/3 votash). Mandati i Bordit: 4 vjet.",
+    "legal": "Baza Ligjore"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "contactUs": "Na Kontaktoni",
+    "contactText": "Na kontaktoni për më shumë informacion në emailin e organizatës",
+    "contactFormName": "Emri",
+    "contactFormEmail": "Email",
+    "contactFormOrganization": "Organizata",
+    "contactFormMessage": "Mesazhi",
+    "contactCta": "Dërgo",
+    "contactFormSuccess": "Mesazhi u dërgua. Do të ju përgjigjemi shpejt.",
+    "contactFormAccepted": "Kerkesa u pranua.",
+    "contactFormError": "Diçka shkoi keq. Ju lutemi provoni përsëri ose na shkruani në info@ideactlab.org.",
+    "address": "Adresa",
+    "email": "Email",
+    "infoTitle": "Informacion Kontakti"
+  },
+  "footer": {
+    "tagline": "IDEACT: Laboratori i Politikave Inovative",
+    "contactTitle": "Na kontaktoni",
+    "addressLabel": "Adresa",
+    "addressValue": "Rr. e Elbasanit, P.89, Ap.22\nTiranë, Shqipëri",
+    "locationTitle": "Vendodhja",
+    "viewOnMaps": "Shiko vendodhjen në Google Maps",
+    "rights": "Të gjitha të drejtat e rezervuara",
+    "navTitle": "Navigim",
+    "navHero": "Kryefaqja",
+    "navMission": "Misioni ynë",
+    "navAbout": "Rreth nesh",
+    "navWhatWeDo": "Çfarë bëjmë",
+    "navHowWeWork": "Si punojmë",
+    "navWhoWeWorkWith": "Me kë punojmë",
+    "navTeam": "Njihuni me ekipin tonë",
+    "navBoard": "Bordi i Drejtorëve",
+    "navGovernance": "Qeverisja",
+    "navContact": "Kontakt"
+  }
+}

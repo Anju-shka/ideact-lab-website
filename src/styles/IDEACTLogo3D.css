@@ -1,0 +1,47 @@
+.ideact-logo-3d {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ideact-logo-3d--minimal {
+  font-family: Poppins, Arial, sans-serif;
+}
+
+.ideact-logo-3d--default {
+  font-family: Arial, sans-serif;
+}
+
+.ideact-logo-3d__word {
+  box-sizing: border-box;
+}
+
+.ideact-logo-3d--small .ideact-logo-3d__word {
+  font-size: 16px;
+}
+
+.ideact-logo-3d--medium .ideact-logo-3d__word {
+  font-size: 20px;
+}
+
+.ideact-logo-3d--large .ideact-logo-3d__word {
+  font-size: 24px;
+}
+
+.ideact-logo-3d--minimal .ideact-logo-3d__word {
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.ideact-logo-3d--default .ideact-logo-3d__word {
+  font-weight: 900;
+  color: #1e3a8a;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(145deg, #3b82f6, #1e40af);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: Arial Black, Arial, sans-serif;
+}
